@@ -17,9 +17,11 @@ jobs:
         uses: lycheeverse/lychee-action@v2
         with:
           # 403/429: some institutional sites (MRST, PhreeQC, SGeMS) block bots.
+          # usgs.gov often times out or returns 504 for CI runners.
           args: >-
             --no-progress
             --accept 200..=299,403,429
             --max-retries 3
+            --exclude '^https://www\.usgs\.gov/'
             README.md
           fail: true
