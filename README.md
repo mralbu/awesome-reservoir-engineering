@@ -72,6 +72,9 @@ Awesome software projects sub-categorized by focus.
 - [neqsim](https://equinor.github.io/neqsimhome/) - ![Equinor](media/icon/equinor.png) ![Java](media/icon/java.png) ![Matlab](media/icon/matlab.png) ![Python](media/icon/python.png) Estimation of phase behaviour and properties for oil and gas fluids
 - [PREOS](https://github.com/CorySimon/PREOS) - ![Python](media/icon/python.png) Computes the fugacity coefficient, compressibility, and density of a gas at a particular temperature and pressure using the Peng-Robinson EoS
 - [zFactor](https://github.com/f0nzie/zFactor) - ![R](media/icon/r.png) Calculates the error measures or deviation between different correlations for gas compressibility compared to the original Standing-Katz chart
+- [thermo](https://github.com/CalebBell/thermo) - ![Python](media/icon/python.png) Thermodynamic properties and vapor-liquid flash calculations with Peng-Robinson and other cubic equations of state
+- [thermopack](https://github.com/thermotools/thermopack) - ![Fortran](media/icon/fortran.png) ![C++](media/icon/cplusplus.png) ![Python](media/icon/python.png) SINTEF/NTNU thermodynamics library for multiphase equilibria with cubic and SAFT equations of state, including CO2 mixtures
+- [phasepy](https://github.com/gustavochm/phasepy) - ![Python](media/icon/python.png) Fluid phase equilibria and interfacial properties using cubic equations of state with several mixing rules
 ### Rock-Fluid Interaction
 - [PhreeQC](https://www.usgs.gov/software/phreeqc-version-3) - ![C++](media/icon/cplusplus.png) Reactions in water and between water and rocks and sediments (speciation, batch-reaction, one-dimensional transport, and inverse geochemical calculations)
 - [Reaktoro](https://github.com/reaktoro/reaktoro) - ![C++](media/icon/cplusplus.png) ![Python](media/icon/python.png) Unified framework for modelling chemically reactive systems
@@ -93,6 +96,7 @@ Awesome software projects sub-categorized by focus.
 - [GeoStat-Framework](https://github.com/GeoStat-Framework) - ![Python](media/icon/python.png) Framework for geostatistical simulations
 ### Geomechanics
 - [Geomechanics.jl](https://github.com/scuervo91/Geomechanics.jl) - ![julia](media/icon/julia.png) Geomechanics analysis focused on the Unconventional Resources evaluation
+- [PyFrac](https://github.com/GeoEnergyLab-EPFL/PyFrac) - ![Python](media/icon/python.png) Planar 3D hydraulic fracture propagation simulator from EPFL
 ### Data Formats and I/O
 - [resdata](https://github.com/equinor/resdata) - ![Equinor](media/icon/equinor.png) ![Python](media/icon/python.png) Reading and writing Eclipse reservoir simulator files (formerly libecl)
 - [Fesapi](https://github.com/F2I-Consulting/fesapi) - ![C++](media/icon/cplusplus.png) ![Java](media/icon/java.png) ![C#](media/icon/csharp.png) Reading and writing [RESQML2](https://www.energistics.org/resqml-data-standards) files
@@ -110,6 +114,7 @@ Awesome software projects sub-categorized by focus.
 - [petbox-dca](https://github.com/petbox-dev/dca) - ![Python](media/icon/python.png) Decline curve models including Modified and Transient Hyperbolic, Duong and Power-Law Exponential, plus secondary-phase GOR/CGR and WOR/WGR functions
 - [pyResToolbox](https://github.com/mwburgoyne/pyResToolbox) - ![Python](media/icon/python.png) Reservoir engineering utilities for oil and gas PVT, black-oil table generation, material balance, IPR and VLP
 - [pyreservoir](https://github.com/yohanesnuwara/pyreservoir) - ![Python](media/icon/python.png) Reservoir engineering calculations including well test analysis, material balance and decline curves (CC BY-NC-ND license)
+- [pywaterflood](https://github.com/frank1010111/pywaterflood) - ![Python](media/icon/python.png) Well connectivity analysis for waterfloods, CO2 floods and geothermal fields using capacitance-resistance models (CRM)
 ### CO2 Storage and Geothermal
 - [pyopmspe11](https://github.com/OPM/pyopmspe11) - ![Python](media/icon/python.png) Reproducible OPM Flow setups for the SPE11 CO2 storage comparative solution project
 - [pyopmnearwell](https://github.com/cssr-tools/pyopmnearwell) - ![Python](media/icon/python.png) Near-well dynamics simulation using OPM Flow
@@ -117,6 +122,7 @@ Awesome software projects sub-categorized by focus.
 - [Fimbul.jl](https://github.com/sintefmath/Fimbul.jl) - ![Julia](media/icon/julia.png) Geothermal reservoir and thermal energy storage simulation built on JutulDarcy.jl
 - [Waiwera](https://github.com/waiwera/waiwera) - ![Fortran](media/icon/fortran.png) Parallel open-source geothermal flow simulator
 - [GEOPHIRES-X](https://github.com/NatLabRockies/GEOPHIRES-X) - ![Python](media/icon/python.png) NREL's geothermal techno-economic simulator
+- [toughio](https://github.com/keurfonluu/toughio) - ![Python](media/icon/python.png) Pre- and post-processing of input and output files for the TOUGH family of simulators
 ### Machine Learning and Surrogate Models
 - [U-FNO](https://github.com/gegewen/ufno) - ![Python](media/icon/python.png) Enhanced Fourier neural operator for fast multiphase flow prediction in CO2 storage
 - [PhysicsNeMo](https://github.com/NVIDIA/physicsnemo) - ![Python](media/icon/python.png) NVIDIA's physics-ML framework (formerly Modulus) for neural operators and physics-informed surrogate models
@@ -141,6 +147,8 @@ Awesome software projects sub-categorized by focus.
 - [Egg Model](https://data.4tu.nl/articles/dataset/The_Egg_Model_-_data_files/12707642) - Ensemble of 101 synthetic channelized reservoir models for waterflooding optimization and history matching studies
 - [SPE11 Results](https://doi.org/10.18419/DARUS-4750) - Submitted results from the 11th SPE Comparative Solution Project on geological CO2 storage
 - [Pore-Scale CO2-Water Benchmark](https://arxiv.org/abs/2503.17592) - 624 heterogeneous 2D pore-scale CO2 injection simulations for machine learning benchmarking
+- [FORCE 2020 Well Log and Lithofacies Dataset](https://zenodo.org/records/4351156) - Logs and hand-interpreted lithology for 118 Norwegian Sea wells from the FORCE 2020 machine learning competition
+- [Sleipner CO2 Reference Dataset](https://co2datashare.org/) - Sleipner 2019 benchmark model and time-lapse seismic for CO2 storage studies, hosted on CO2DataShare
 
 | ▲ [Top](#awesome-reservoir-engineering) |
 | --- |
