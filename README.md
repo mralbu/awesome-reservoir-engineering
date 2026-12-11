@@ -123,6 +123,7 @@ Awesome software projects sub-categorized by focus.
 - [Waiwera](https://github.com/waiwera/waiwera) - ![Fortran](media/icon/fortran.png) Parallel open-source geothermal flow simulator
 - [GEOPHIRES-X](https://github.com/NatLabRockies/GEOPHIRES-X) - ![Python](media/icon/python.png) NREL's geothermal techno-economic simulator
 - [toughio](https://github.com/keurfonluu/toughio) - ![Python](media/icon/python.png) Pre- and post-processing of input and output files for the TOUGH family of simulators
+- [forecast-audit](https://github.com/tonizemani2/forecast-audit) - ![Python](media/icon/python.png) Registered production forecast for the Project Red enhanced geothermal well pair (Nevada), scored monthly against regulator records with a reproducible audit script
 ### Machine Learning and Surrogate Models
 - [U-FNO](https://github.com/gegewen/ufno) - ![Python](media/icon/python.png) Enhanced Fourier neural operator for fast multiphase flow prediction in CO2 storage
 - [PhysicsNeMo](https://github.com/NVIDIA/physicsnemo) - ![Python](media/icon/python.png) NVIDIA's physics-ML framework (formerly Modulus) for neural operators and physics-informed surrogate models
